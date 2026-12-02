@@ -12,7 +12,7 @@
 
 <img src="Resources/AppIcon-preview.png" alt="Ícone do GridApp" width="140">
 
-> Um app nativo de macOS para criar contact sheets de vídeos. Feito para Apple Silicon, com zoom no trackpad, edição direta de frames e automação no Finder e Atalhos.
+> Um app nativo e gratuito de macOS para criar contact sheets de vídeos. Feito para Apple Silicon. 
 
 </div>
 
@@ -28,14 +28,13 @@ O que já funciona e o que está nos planos:
 - [x] Cabeçalho técnico com tamanho de fonte, espaçamento e alinhamento ajustáveis
 - [x] Configurações (`⌘,`) com cores de tema, modo Claro/Escuro/Sistema e densidade (`Compacto`, `Normal`, `Espaçoso`)
 - [x] **Ação Rápida no Finder**, **Apple Atalhos** (`AppIntents`) e modo terminal `--headless`
-- [x] Ícone Liquid Glass compilado em `Assets.car` via GitHub Actions (`xcode-27`)
-- [ ] Assinatura e notarização Apple Developer para distribuição
+- [x] Ícone Liquid Glass e nova identidade (`xcode-27`)
 
 ## 💻 Pré-requisitos
 
 Antes de começar, verifique se você tem:
 
-- Um Mac com **macOS 14.0 ou superior** (**Apple Silicon `arm64`**).
+- **macOS 14.0 ou superior** (**Apple Silicon `arm64`**).
 - **Xcode Command Line Tools** (`swiftc`) para compilar com `build_app.sh`.
 - *(Opcional)* **FFmpeg** via Homebrew para formatos extras (`MKV`, `AVI`, `WebM`) e exportação em `WebP`:
 
@@ -69,10 +68,9 @@ rm -rf /Applications/GridApp.app && cp -R GridApp.app /Applications/GridApp.app
 ### Interface do app
 
 1. Arraste vídeos para a janela (ou aperte `⌘O`).
-2. Use a pinça no trackpad para dar zoom (`⌘+`, `⌘-` ou `⌘0` para `100%`).
-3. Passe o mouse e clique em qualquer miniatura para ajustar o tempo da captura, depois clique em **Aplicar** ou **Cancelar**.
-4. Ajuste grade, cabeçalho e cores em **Ajustes & Design** (`⌘1`) ou salve modelos próprios (`⇧⌘M`).
-5. Exporte em **JPEG**, **PNG**, **TIFF** ou **WebP** em **Exportação** (`⌘2`), ou exporte a fila em lote (`⇧⌘E`).
+2. Faça os ajustes finos dos frames do vídeo.
+3. Ajuste grade, cabeçalho e cores em **Ajustes & Design** (`⌘1`) ou salve modelos próprios (`⇧⌘M`).
+4. Exporte em **JPEG**, **PNG**, **TIFF** ou **WebP** em **Exportação** (`⌘2`), ou exporte a fila em lote (`⇧⌘E`).
 
 ### Atalhos de teclado
 
