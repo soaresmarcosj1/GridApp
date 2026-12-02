@@ -12,7 +12,7 @@
 
 <img src="Resources/AppIcon-preview.png" alt="GridApp icon" width="140">
 
-> A native macOS app for creating video contact sheets. Built for Apple Silicon with trackpad zoom, click-to-edit frames, and Finder/Shortcuts automation.
+> A native macOS app for creating video contact sheets. Built for Apple Silicon. 
 
 </div>
 
@@ -28,13 +28,13 @@ What is already built and what is planned next:
 - [x] Customizable technical header with font size, line spacing, and alignment controls
 - [x] Settings window (`⌘,`) with theme colors, Light/Dark/System mode, and UI density (`Compacto`, `Normal`, `Espaçoso`)
 - [x] **Finder Quick Action**, **Apple Shortcuts** (`AppIntents`), and `--headless` CLI mode
-- [x] Liquid Glass app icon
+- [x] New icon and visual id. 
 
 ## 💻 Requirements 
 
 Before you start, make sure you have:
 
-- A Mac running **macOS 14.0 or later** (**Apple Silicon `arm64`**).
+- **macOS 14.0 or later** (**Apple Silicon `arm64`**).
 - **Xcode Command Line Tools** (`swiftc`) to build locally with `build_app.sh`.
 - *(Optional)* **FFmpeg** via Homebrew for extra formats (`MKV`, `AVI`, `WebM`) and `WebP` export:
 
@@ -68,8 +68,7 @@ rm -rf /Applications/GridApp.app && cp -R GridApp.app /Applications/GridApp.app
 ### Desktop app
 
 1. Drop video files into the window (or press `⌘O`).
-2. Pinch on the trackpad to zoom (`⌘+`, `⌘-`, `⌘0` for `100%`).
-3. Hover and click any frame to fine-tune its timestamp, then click **Aplicar** or **Cancelar**.
+2. Hover and click any frame to fine-tune its timestamp.
 4. Adjust layout, header, and colors under **Ajustes & Design** (`⌘1`), or save reusable presets (`⇧⌘M`).
 5. Export as **JPEG**, **PNG**, **TIFF**, or **WebP** under **Exportação** (`⌘2`), or batch-export the queue (`⇧⌘E`).
 
